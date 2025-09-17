@@ -1,0 +1,20 @@
+# ───────── Core ML / NLP ─────────
+torch==2.3.0               # used in CondensedSentimentAnalyzer:contentReference[oaicite:0]{index=0}
+transformers==4.41.0       # tokenizer + DistilBERT model:contentReference[oaicite:1]{index=1}
+
+# ───────── Data handling ─────────
+pandas==2.3.1              # tabular manipulation:contentReference[oaicite:2]{index=2}
+numpy==1.26.4              # numerical ops:contentReference[oaicite:3]{index=3}
+scipy==1.13.0              # z-score normalisation:contentReference[oaicite:4]{index=4}
+
+# ───────── LLM tooling ─────────
+langchain-openai==0.1.1    # ChatOpenAI wrapper used throughout LLM modules:contentReference[oaicite:5]{index=5}
+openai>=1.30.0             # pulled in by langchain-openai, but listed explicitly
+
+# ───────── API layer ─────────
+fastapi==0.111.0           # web framework:contentReference[oaicite:6]{index=6}
+pydantic==2.7.1            # request/response models:contentReference[oaicite:7]{index=7}
+uvicorn[standard]==0.30.0  # ASGI server with hot-reload (matches your README)
+
+# ───────── Utilities ─────────
+python-dotenv==1.0.1       # loads the API key from .env (see main.py)

@@ -1,0 +1,97 @@
+
+body {
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  background:#f5f5f5;
+}
+
+#wrapper {
+  display:flex;
+  align-items:flex-start;    
+  height:100vh;
+}
+
+#trace-col {
+  width:330px;
+  padding:12px 16px 12px 12px;
+  border-right:1px solid #ccc;
+  background:#fff;
+  font:14px/1.4 monospace;
+  overflow-y:auto;
+}
+
+#trace-view { white-space:pre-wrap; }
+
+#chat-container {
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  height:100%;
+  background:#fff;
+  box-shadow:0 0 15px rgba(0,0,0,0.05);
+}
+
+#metrics-bar {
+  font:13px monospace;
+  padding:6px 16px;
+  border-bottom:1px solid #eee;
+  background:#fafafa;
+}
+
+#chat-window {
+  flex:1;
+  padding:20px;
+  overflow-y:auto;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.message {
+  max-width:75%;
+  padding:10px 14px;
+  border-radius:16px;
+  font-size:14px;
+  word-wrap:break-word;
+}
+
+.user { align-self:flex-end; background:#dcf8c6; }
+.bot  { align-self:flex-start; background:#f1f0f0; }
+
+#input-section {
+  display:flex;
+  padding:10px;
+  border-top:1px solid #ccc;
+}
+
+#user-input {
+  flex:1;
+  padding:10px;
+  font-size:15px;
+  border:1px solid #ccc;
+  border-radius:20px;
+  resize:none;
+  outline:none;
+}
+
+#send-btn {
+  background:#007bff;
+  color:#fff;
+  border:none;
+  border-radius:20px;
+  padding:0 18px;
+  margin-left:10px;
+  cursor:pointer;
+}
+
+#global-bar{
+  font:14px monospace;
+  padding:4px 0;
+  border-bottom:1px solid #ddd;
+  margin-bottom:6px;
+}
+
+#trace-view{
+  white-space:pre;        
+  font:13px monospace;
+}
